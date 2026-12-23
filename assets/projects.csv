@@ -1,0 +1,8 @@
+project,category,visibility,description,technologies
+PRX AI Assistant,AI / MCP,Private,MCP server for member cashback questions using live product data,TypeScript; MCP; Supabase; PostgreSQL; Deno
+BettorEdge,Sportstech / Full Stack,Live,Peer-to-peer sports marketplace,
+Navix Health,AI / Healthtech / SaaS,Live,AI-native EMR and CRM platform,AI; REST API; HL7 FHIR; MCP; HL7
+Childbook AI,Generative AI / SaaS,Live,Personalized illustrated children's storybook generator,Generative AI; LLM; ComfyUI; LoRA; AI image generation
+Idle Conflict,Game Development / Full Stack,Live,Persistent multiplayer military strategy game,Browser-based gaming; Multiplayer systems; Game engine logic; Server-side simulation; Interactive world map
+Loyal,Web3 / DeFi / Fintech,Live,Automated DeFi yield optimization platform,Solana; Squads Smart Accounts; Kamino K-Lend; USDC; Web3 SDK
+Monitask,SaaS / Workforce Management,Live,Workforce management and productivity analytics,REST API; Desktop applications; Third-party integrations; SaaS; Cross-platform
