@@ -1,20 +1,16 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0b1220,50:174d78,100:13b8a6&amp;height=180&amp;section=header&amp;text=Daniel%20Sosa&amp;fontSize=52&amp;fontColor=ffffff&amp;fontAlignY=40&amp;desc=Software%20Engineer&amp;descSize=20&amp;descAlignY=65" width="100%" alt="Daniel Sosa — Software Engineer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0b1220,50:174d78,100:13b8a6&amp;height=180&amp;section=header&amp;text=Software%20Engineer&amp;fontSize=52&amp;fontColor=ffffff&amp;fontAlignY=45" width="100%" alt="Software Engineer" />
 
   <h3>AI Engineer · Full-Stack Engineer · Mobile App Developer</h3>
 
   <p>I build intelligent, scalable products across AI, web and mobile.</p>
 
-  <a href="https://techman.site/"><img src="https://img.shields.io/badge/Portfolio-0D9488?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:daniel.sosa@techman.site"><img src="https://img.shields.io/badge/Email-0369A1?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/techman828?tab=repositories"><img src="https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories" /></a>
-
 </div>
 
 ## About Me
 
-I'm **Daniel Sosa**, a software engineer specializing in AI engineering, full-stack development and mobile applications. I connect intelligent features with reliable backend services and intuitive user experiences, taking products from architecture and implementation to deployment.
+I'm a software engineer specializing in AI engineering, full-stack development and mobile applications. I connect intelligent features with reliable backend services and intuitive user experiences, taking products from architecture and implementation to deployment.
 
 - **AI engineering** — LLM applications, RAG, AI agents, MCP servers and intelligent automation.
 - **Full-stack engineering** — responsive interfaces, APIs, databases, browser extensions and cloud infrastructure.
@@ -133,35 +129,18 @@ My engineering focus spans the following six areas. Each includes the core techn
 
 | Project | Domain | Product focus |
 | --- | --- | --- |
-| **PRX AI Assistant** | AI · MCP | Cashback assistant connected to live product data through MCP |
-| **BettorEdge** | Sportstech · Full-stack | Peer-to-peer sports marketplace |
-| **Navix Health** | AI · Healthtech · SaaS | AI-native EMR and CRM platform with healthcare interoperability |
-| **Childbook AI** | Generative AI · SaaS | Personalized illustrated storybooks using LLMs and image generation |
-| **Idle Conflict** | Full-stack · Gaming | Persistent multiplayer strategy game with interactive world maps |
-| **Loyal** | Fintech · Web3 | Automated DeFi yield optimization on Solana |
-| **Monitask** | SaaS · Cross-platform | Workforce management and productivity analytics |
-
-Explore my work on [techman.site](https://techman.site/) and [GitHub](https://github.com/techman828?tab=repositories).
-
-## GitHub Activity
-
-<div align="center">
-  <a href="https://github.com/techman828">
-    <img src="https://github-readme-stats.vercel.app/api?username=techman828&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;rank_icon=github" height="165" alt="GitHub activity statistics" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=techman828&amp;layout=compact&amp;theme=transparent&amp;hide_border=true&amp;langs_count=8" height="165" alt="Languages in public GitHub repositories" />
-  </a>
-  <br />
-  <a href="https://github.com/techman828?tab=overview">
-    <img src="https://streak-stats.demolab.com/?user=techman828&amp;theme=transparent&amp;hide_border=true" alt="GitHub contribution streak" />
-  </a>
-</div>
+| **AI Assistant** | AI · MCP | Cashback assistant connected to live product data through MCP |
+| **Sports Marketplace** | Sportstech · Full-stack | Peer-to-peer sports marketplace |
+| **Healthcare Platform** | AI · Healthtech · SaaS | AI-native EMR and CRM platform with healthcare interoperability |
+| **Storybook Generator** | Generative AI · SaaS | Personalized illustrated storybooks using LLMs and image generation |
+| **Multiplayer Strategy Game** | Full-stack · Gaming | Persistent multiplayer gameplay with interactive world maps |
+| **DeFi Platform** | Fintech · Web3 | Automated DeFi yield optimization on Solana |
+| **Workforce Management Platform** | SaaS · Cross-platform | Workforce management and productivity analytics |
 
 ## Let's Connect
 
 I'm available for remote freelance and contract opportunities in AI engineering, full-stack software development and mobile applications.
 
 <div align="center">
-  <a href="https://techman.site/"><strong>Portfolio</strong></a> · <a href="mailto:daniel.sosa@techman.site"><strong>Email</strong></a> · <a href="https://github.com/techman828"><strong>GitHub</strong></a>
-  <br /><br />
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0b1220,50:174d78,100:13b8a6&amp;height=100&amp;section=footer" width="100%" alt="" />
 </div>
