@@ -1,1 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img"><title>Daniel Sosa | AI Engineer and Full-Stack Engineer</title><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#182737"/><stop offset=".62" stop-color="#10151c"/><stop offset="1" stop-color="#111820"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8cc4f5" stroke-opacity=".035"/></pattern></defs><rect x=".5" y=".5" width="959" height="319" rx="17" fill="url(#bg)" stroke="#314255"/><rect x="1" y="1" width="958" height="318" rx="16" fill="url(#grid)"/><g font-family="Segoe UI, Arial, sans-serif"><path d="M690 56L801.0670775239469 32.90841544731942" stroke="#385a77" stroke-width="1.5" /><path d="M690 56L660.4373900617127 146.21106381223456" stroke="#385a77" stroke-width="1.5" /><path d="M690 56L809.9407105452864 144.0451614404279" stroke="#385a77" stroke-width="1.5" /><path d="M801.0670775239469 32.90841544731942L911.731500438437 64.38355216568249" stroke="#385a77" stroke-width="1.5" /><path d="M801.0670775239469 32.90841544731942L809.9407105452864 144.0451614404279" stroke="#385a77" stroke-width="1.5" /><path d="M911.731500438437 64.38355216568249L809.9407105452864 144.0451614404279" stroke="#385a77" stroke-width="1.5" /><path d="M911.731500438437 64.38355216568249L923.0035360551232 184.1880107644399" stroke="#385a77" stroke-width="1.5" /><path d="M660.4373900617127 146.21106381223456L809.9407105452864 144.0451614404279" stroke="#385a77" stroke-width="1.5" /><path d="M660.4373900617127 146.21106381223456L730.2465722870118 257.1735639241958" stroke="#385a77" stroke-width="1.5" /><path d="M809.9407105452864 144.0451614404279L923.0035360551232 184.1880107644399" stroke="#385a77" stroke-width="1.5" /><path d="M809.9407105452864 144.0451614404279L730.2465722870118 257.1735639241958" stroke="#385a77" stroke-width="1.5" /><path d="M809.9407105452864 144.0451614404279L871.793219267464 275.6673723505626" stroke="#385a77" stroke-width="1.5" /><path d="M923.0035360551232 184.1880107644399L871.793219267464 275.6673723505626" stroke="#385a77" stroke-width="1.5" /><path d="M923.0035360551232 184.1880107644399L947.8395983601574 296.2562992129113" stroke="#385a77" stroke-width="1.5" /><path d="M730.2465722870118 257.1735639241958L871.793219267464 275.6673723505626" stroke="#385a77" stroke-width="1.5" /><path d="M871.793219267464 275.6673723505626L947.8395983601574 296.2562992129113" stroke="#385a77" stroke-width="1.5" /><circle cx="690" cy="56" r="2.6" fill="#8cc4f5" opacity=".72"/><circle cx="801.0670775239469" cy="32.90841544731942" r="3.6939122802502657" fill="#8cc4f5" opacity=".72"/><circle cx="911.731500438437" cy="64.38355216568249" r="3.7820866548733862" fill="#8cc4f5" opacity=".72"/><circle cx="660.4373900617127" cy="146.21106381223456" r="2.7834560104778276" fill="#8cc4f5" opacity=".72"/><circle cx="809.9407105452864" cy="144.0451614404279" r="1.6161567560996932" fill="#8cc4f5" opacity=".72"/><circle cx="923.0035360551232" cy="184.1880107644399" r="1.35339844293792" fill="#8cc4f5" opacity=".72"/><circle cx="730.2465722870118" cy="257.1735639241958" r="2.2367598523413963" fill="#8cc4f5" opacity=".72"/><circle cx="871.793219267464" cy="275.6673723505626" r="3.454082578334426" fill="#8cc4f5" opacity=".72"/><circle cx="947.8395983601574" cy="296.2562992129113" r="3.8861657206103963" fill="#8cc4f5" opacity=".72"/><circle cx="797" cy="151" r="65" fill="#152331" stroke="#355775"/><circle cx="797" cy="151" r="55" fill="#13202d" stroke="#5885aa" stroke-dasharray="3 7" transform="rotate(0 797 151)"/><text x="797" y="168" font-size="49" fill="#8cc4f5" font-weight="800" text-anchor="middle">DS</text><rect x="699" y="50" width="65" height="27" rx="8" fill="#152331" stroke="#395b76"/><text x="731.5" y="68" font-size="11" fill="#8cc4f5" font-weight="700" text-anchor="middle">LLM</text><rect x="851" y="84" width="65" height="27" rx="8" fill="#152331" stroke="#395b76"/><text x="883.5" y="102" font-size="11" fill="#8cc4f5" font-weight="700" text-anchor="middle">MCP</text><rect x="684" y="218" width="65" height="27" rx="8" fill="#152331" stroke="#395b76"/><text x="716.5" y="236" font-size="11" fill="#8cc4f5" font-weight="700" text-anchor="middle">API</text><rect x="850" y="226" width="65" height="27" rx="8" fill="#152331" stroke="#395b76"/><text x="882.5" y="244" font-size="11" fill="#8cc4f5" font-weight="700" text-anchor="middle">UI</text><text x="42" y="49" font-size="12" fill="#69dfbd" font-weight="700" letter-spacing="1.7">AVAILABLE FOR PROJECTS</text><circle cx="32" cy="45" r="4.5" fill="#69dfbd" opacity="0.72"/><text x="32" y="117" font-size="58" fill="#f1f6fb" font-weight="750" >Daniel Sosa</text><text x="34" y="154" font-size="25" fill="#8cc4f5" font-weight="650" >AI Engineer  /  Full-Stack Engineer</text><text x="34" y="184" font-size="17" fill="#b3c5d6" font-weight="500" >MCP &amp; LLM Systems  ·  Backend  ·  Automation</text><text x="34" y="227" font-size="17" fill="#b3c5d6" font-weight="400" >I design and ship AI assistants, scalable web applications,</text><text x="34" y="252" font-size="17" fill="#b3c5d6" font-weight="400" >browser extensions and automations, from prototype to production.</text><path d="M34 275L608 275" stroke="#344b60" stroke-width="1.5" /><text x="34" y="299" font-size="12" fill="#8cc4f5" font-weight="700" letter-spacing="1.1">AI SYSTEMS  ·  SCALABLE PRODUCTS  ·  REAL IMPACT</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="336" viewBox="0 0 960 336" role="img" aria-labelledby="title desc">
+  <title id="title">Daniel Sosa — AI and full-stack engineer</title>
+  <desc id="desc">AI systems, full-stack development, integrations and automation.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#111827"/><stop offset="1" stop-color="#080d19"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#6346d8" stop-opacity=".38"/><stop offset="1" stop-color="#6346d8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x2="1" y2="1">
+      <stop stop-color="#a99bff"/><stop offset=".5" stop-color="#7ac8ff"/><stop offset="1" stop-color="#67f2c9"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#b7c9ff" opacity=".12"/>
+    </pattern>
+    <clipPath id="bounds"><rect x="1" y="1" width="958" height="334" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="960" height="336" fill="url(#background)"/>
+    <ellipse cx="784" cy="154" rx="280" ry="242" fill="url(#aura)"/>
+    <rect x="576" width="384" height="336" fill="url(#dots)"/>
+    <g fill="none" stroke="#9aafff" stroke-opacity=".20">
+      <circle cx="765" cy="164" r="148"/>
+      <circle cx="765" cy="164" r="116" stroke-dasharray="3 8"/>
+      <ellipse cx="765" cy="164" rx="170" ry="60" transform="rotate(-35 765 164)"/>
+      <ellipse cx="765" cy="164" rx="170" ry="60" transform="rotate(35 765 164)"/>
+    </g>
+    <g fill="none" stroke="url(#accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M765 83 835 123 835 204 765 245 695 204 695 123Z" fill="#141e38" fill-opacity=".83"/>
+      <path d="M765 83V164L695 204M765 164l70 40M695 123l70 41 70-41M765 164v81" stroke-opacity=".46"/>
+      <path d="M765 103 818 134 818 195 765 225 712 195 712 134Z" stroke-opacity=".55"/>
+      <path d="M765 103 712 134 765 165 818 134 M765 225V165" stroke-opacity=".55"/>
+      <circle cx="765" cy="164" r="29" fill="#111a2b"/>
+      <path d="m756 155-9 9 9 9m18-18 9 9-9 9m-6-21-6 24" stroke-width="2.5"/>
+    </g>
+    <g fill="#8de7ff"><circle cx="765" cy="83" r="4"/><circle cx="835" cy="123" r="4"/><circle cx="695" cy="204" r="4"/><circle cx="765" cy="245" r="4"/></g>
+    <g font-family="Consolas, monospace" font-size="13" font-weight="700" text-anchor="middle">
+      <rect x="628" y="65" width="72" height="30" rx="8" fill="#18243b" stroke="#6274a4"/><text x="664" y="85" fill="#bfb3ff">LLM</text>
+      <rect x="836" y="53" width="76" height="30" rx="8" fill="#18243b" stroke="#6274a4"/><text x="874" y="73" fill="#9edaff">MCP</text>
+      <rect x="606" y="236" width="76" height="30" rx="8" fill="#18243b" stroke="#6274a4"/><text x="644" y="256" fill="#a2f2dc">API</text>
+      <rect x="846" y="249" width="76" height="30" rx="8" fill="#18243b" stroke="#6274a4"/><text x="884" y="269" fill="#a2f2dc">CI/CD</text>
+    </g>
+    <path d="M48 44h56" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+    <g font-family="Segoe UI, Arial, sans-serif">
+      <text x="48" y="75" fill="#a9b7cf" font-size="14" font-weight="600" letter-spacing="2">SOFTWARE ENGINEER</text>
+      <text x="44" y="144" fill="#f5f7ff" font-size="63" font-weight="750" letter-spacing="-2">Daniel Sosa</text>
+      <text x="48" y="188" fill="url(#accent)" font-size="29" font-weight="650">AI &amp; Full-Stack Engineer</text>
+      <text x="48" y="231" fill="#c3cde0" font-size="18">Intelligent systems, modern web development,</text>
+      <text x="48" y="257" fill="#c3cde0" font-size="18">browser extensions and workflow automation.</text>
+      <rect x="48" y="282" width="8" height="8" rx="4" fill="#67f2c9"/>
+      <text x="65" y="291" fill="#a2f2dc" font-size="14" font-weight="600">Available for remote freelance and contract work</text>
+    </g>
+  </g>
+  <rect x=".75" y=".75" width="958.5" height="334.5" rx="20" fill="none" stroke="#3d4b68" stroke-width="1.5"/>
+</svg>
