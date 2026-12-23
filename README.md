@@ -22,23 +22,23 @@ I'm a software engineer specializing in AI engineering, full-stack development a
 
 ## Technical Skills & Technology Ecosystem
 
-My engineering focus spans the following six areas. Each includes the core technologies and the broader tools and concepts relevant to that specialty.
+**Programming languages:** Python, JavaScript, TypeScript, SQL, R, Go, Java, C#, PHP, Ruby, Rust, Swift, Objective-C, Kotlin, Dart
 
 ### 1. AI & Machine Learning Engineering
 
-![Python, PyTorch, TensorFlow, scikit-learn, OpenCV, Jupyter](https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,jupyter&perline=12)
+![PyTorch, TensorFlow, Scikit-learn, OpenCV](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&perline=12)
 
 | Category | Technologies & skills |
 | --- | --- |
-| Programming & mathematics | Python, R, SQL, NumPy, Pandas, SciPy, linear algebra, statistics, probability, optimization |
-| Machine learning | Scikit-learn, XGBoost, LightGBM, regression, classification, clustering, recommendation systems, time-series forecasting |
+| Scientific computing & mathematics | NumPy, Pandas, SciPy, linear algebra, statistics, probability, optimization |
+| Data analysis & preparation | Jupyter, Matplotlib, Seaborn, Polars, Spark, Airflow, ETL/ELT, data pipelines, feature engineering |
+| Classical machine learning | Scikit-learn, XGBoost, LightGBM, regression, classification, clustering, recommendation systems, time-series forecasting |
 | Deep learning | PyTorch, TensorFlow, Keras, JAX, CNNs, RNNs, LSTMs, Transformers, transfer learning |
 | Computer vision | OpenCV, YOLO, image classification, object detection, segmentation, OCR, image processing |
-| NLP & speech | spaCy, NLTK, Hugging Face, text classification, named entity recognition, speech recognition, text-to-speech |
-| Data engineering & analysis | Jupyter, Matplotlib, Seaborn, Polars, Spark, Airflow, ETL/ELT, data pipelines, feature engineering |
-| MLOps & inference | MLflow, Weights & Biases, DVC, ONNX, TensorRT, CUDA, distributed training, model registries, model monitoring |
+| Natural language & speech processing | spaCy, NLTK, text classification, named entity recognition, speech recognition, text-to-speech |
+| ML training & inference | MLflow, Weights & Biases, DVC, ONNX, TensorRT, CUDA, distributed training, model registries, model monitoring |
 
-### 2. Generative AI, LLMs & Agent Engineering
+### 2. Generative AI & Agent Engineering
 
 <p>
   <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="OpenAI" />
@@ -52,78 +52,87 @@ My engineering focus spans the following six areas. Each includes the core techn
 
 | Category | Technologies & skills |
 | --- | --- |
-| LLM providers & models | OpenAI, Anthropic Claude, Google Gemini, Llama, Mistral, DeepSeek, Qwen, AWS Bedrock, Azure OpenAI |
+| Foundation models & APIs | OpenAI, Anthropic Claude, Google Gemini, Llama, Mistral, DeepSeek, Qwen, AWS Bedrock, Azure OpenAI |
 | Agent frameworks | LangChain, LangGraph, LlamaIndex, OpenAI Agents SDK, Claude Agent SDK, CrewAI, AutoGen |
-| Agent capabilities & integration | MCP, function calling, tool use, structured outputs, agent orchestration, memory, human-in-the-loop workflows |
-| Knowledge & retrieval | RAG, embeddings, chunking, hybrid search, reranking, knowledge graphs, document parsing, semantic search |
-| Vector databases | pgvector, Pinecone, Qdrant, Weaviate, Chroma, Milvus, FAISS |
-| Prompting & tuning | Prompt engineering, few-shot prompting, fine-tuning, LoRA, QLoRA, PEFT, quantization, distillation |
-| Multimodal & generative media | Vision-language models, Whisper, Stable Diffusion, ComfyUI, Diffusers, image and audio generation |
-| Serving & evaluation | Ollama, vLLM, llama.cpp, Hugging Face Transformers, LangSmith, Langfuse, Ragas, model evaluation, latency and cost optimization |
-| AI reliability & safety | Guardrails, prompt injection mitigation, schema validation, grounding, privacy, hallucination detection |
+| Agent orchestration & tools | MCP, function calling, tool use, structured outputs, memory, human-in-the-loop workflows |
+| Retrieval-augmented generation | RAG, embeddings, chunking, hybrid search, reranking, knowledge graphs, document parsing, semantic search |
+| Vector search | pgvector, Pinecone, Qdrant, Weaviate, Chroma, Milvus, FAISS |
+| Prompting & model adaptation | Prompt engineering, few-shot prompting, fine-tuning, LoRA, QLoRA, PEFT, quantization, distillation |
+| Multimodal generation | Vision-language models, Whisper, Stable Diffusion, ComfyUI, Hugging Face Diffusers, image and audio generation |
+| LLM serving | Ollama, vLLM, llama.cpp, Hugging Face Transformers, inference latency and cost optimization |
+| LLM evaluation & safety | LangSmith, Langfuse, Ragas, grounding, hallucination detection, guardrails, prompt injection mitigation |
 
 ### 3. Frontend & Web Application Engineering
 
-![JavaScript, TypeScript, HTML, CSS, React, Next.js, Vue, Nuxt, Angular, Svelte, Tailwind, Vite](https://skillicons.dev/icons?i=js,ts,html,css,react,nextjs,vue,nuxtjs,angular,svelte,tailwind,vite&perline=12)
+![HTML, CSS, React, Next.js, Vue, Nuxt, Angular, Svelte, Tailwind, Vite](https://skillicons.dev/icons?i=html,css,react,nextjs,vue,nuxtjs,angular,svelte,tailwind,vite&perline=12)
 
 | Category | Technologies & skills |
 | --- | --- |
-| Web fundamentals | HTML5, CSS3, JavaScript, TypeScript, DOM, browser APIs, responsive design |
-| Frameworks & rendering | React, Next.js, Vue, Nuxt, Angular, Svelte, SvelteKit, SSR, SSG, ISR, hydration |
-| Styling & components | Tailwind CSS, Sass, Bootstrap, Material UI, shadcn/ui, Radix UI, CSS Modules, Styled Components |
-| State & data fetching | Redux Toolkit, Zustand, Context API, TanStack Query, SWR, Pinia, RxJS |
-| UI/UX & visualization | Figma, design systems, accessibility (WCAG), animations, Framer Motion, GSAP, D3.js, Chart.js, Three.js |
-| Browser applications | Chrome extensions, Manifest V3, content scripts, service workers, IndexedDB, PWA, Web Workers |
-| Build & developer tools | Vite, Webpack, Turbopack, npm, pnpm, Yarn, ESLint, Prettier, Storybook |
-| Testing & optimization | Vitest, Jest, React Testing Library, Cypress, Playwright, Lighthouse, Core Web Vitals, SEO |
+| Web fundamentals | HTML5, CSS3, DOM, browser APIs, responsive design |
+| UI frameworks & rendering | React, Next.js, Vue, Nuxt, Angular, Svelte, SvelteKit, SSR, SSG, ISR, hydration |
+| Styling & component libraries | Tailwind CSS, Sass, Bootstrap, Material UI, shadcn/ui, Radix UI, CSS Modules, Styled Components |
+| Client state | Redux Toolkit, Zustand, Context API, Pinia, RxJS |
+| Server state & data fetching | TanStack Query, SWR |
+| Design & accessibility | Figma, design systems, WCAG, Storybook |
+| Interactive visualization & animation | Framer Motion, GSAP, D3.js, Chart.js, Three.js |
+| Browser extensions & offline web | Chrome extensions, Manifest V3, content scripts, service workers, IndexedDB, PWA, Web Workers |
+| Web build tools | Vite, Webpack, Turbopack, npm, pnpm, Yarn, ESLint, Prettier |
+| Frontend testing & performance | Vitest, Jest, React Testing Library, Cypress, Playwright, Lighthouse, Core Web Vitals, SEO |
 
-### 4. Backend, Databases & Cloud Engineering
+### 4. Backend & Data Engineering
 
-![Node.js, Python, Go, Java, C#, FastAPI, NestJS, PostgreSQL, MongoDB, Redis, Docker, AWS](https://skillicons.dev/icons?i=nodejs,py,go,java,cs,fastapi,nestjs,postgres,mongodb,redis,docker,aws&perline=12)
-
-| Category | Technologies & skills |
-| --- | --- |
-| Languages & runtimes | Python, JavaScript, TypeScript, Java, C#, Go, PHP, Ruby, Rust, SQL, Node.js, Deno, Bun |
-| Backend frameworks | FastAPI, Django, Flask, Express, NestJS, Spring Boot, ASP.NET Core, Laravel, Ruby on Rails, Gin |
-| APIs & communication | REST, GraphQL, gRPC, WebSocket, SSE, Webhooks, OpenAPI, Swagger, Postman |
-| Relational databases | PostgreSQL, MySQL, SQLite, SQL Server, Supabase, Prisma, TypeORM, SQLAlchemy, Drizzle ORM |
-| NoSQL, cache & search | MongoDB, Redis, DynamoDB, Firestore, Elasticsearch, OpenSearch, database indexing and query optimization |
-| Messaging & architecture | Kafka, RabbitMQ, SQS, background jobs, microservices, event-driven architecture, distributed systems, system design |
-| Authentication & security | OAuth 2.0, OpenID Connect, JWT, RBAC, RLS, OWASP, encryption, secrets management, rate limiting |
-| Cloud & hosting | AWS (EC2, S3, Lambda, RDS, ECS), Azure, Google Cloud, Cloudflare, Vercel, Firebase, Supabase |
-| Infrastructure & CI/CD | Docker, Docker Compose, Kubernetes, Helm, Terraform, Git, GitHub Actions, GitLab CI, Jenkins, Linux, Nginx |
-| Testing & observability | Pytest, PHPUnit, Jest, Supertest, integration testing, k6, OpenTelemetry, Prometheus, Grafana, Sentry |
-| Automation & integrations | n8n, Zapier, Make, Google Apps Script, Google Sheets API, payment APIs, third-party integrations, scheduled jobs |
-
-### 5. Mobile App Development — iOS, Android & Cross-Platform
-
-![React, Flutter, Dart, Swift, Kotlin, Android Studio, Firebase](https://skillicons.dev/icons?i=react,flutter,dart,swift,kotlin,androidstudio,firebase&perline=12)
+![Node.js, FastAPI, Django, NestJS, PostgreSQL, MySQL, MongoDB, Redis](https://skillicons.dev/icons?i=nodejs,fastapi,django,nestjs,postgres,mysql,mongodb,redis&perline=12)
 
 | Category | Technologies & skills |
 | --- | --- |
-| Cross-platform development | React Native, Expo, Flutter, Dart, Ionic, Capacitor, .NET MAUI, Kotlin Multiplatform |
-| Native iOS | Swift, Objective-C, SwiftUI, UIKit, Xcode, Swift Package Manager, CocoaPods |
-| Native Android | Kotlin, Java, Jetpack Compose, Android SDK, Android Studio, Gradle, Android Jetpack |
-| UI & navigation | React Navigation, Expo Router, GoRouter, native navigation, adaptive layouts, gestures, animations, accessibility |
-| State management | Redux Toolkit, Zustand, React Context, Riverpod, BLoC, Provider, Swift Combine, Kotlin Flow |
-| Networking & integrations | REST, GraphQL, WebSocket, Axios, Retrofit, URLSession, Dio, Firebase, Supabase |
-| Local data & offline support | SQLite, Room, Core Data, SwiftData, Realm, AsyncStorage, MMKV, caching, synchronization |
-| Device capabilities | Camera, GPS, maps, Bluetooth, NFC, sensors, biometrics, background tasks, media and file handling |
+| Server runtimes & frameworks | Node.js, Deno, Bun, FastAPI, Django, Flask, Express, NestJS, Spring Boot, ASP.NET Core, Laravel, Ruby on Rails, Gin |
+| API design & communication | REST, GraphQL, gRPC, WebSocket, SSE, webhooks, OpenAPI, Swagger, Postman |
+| Relational databases | PostgreSQL, MySQL, SQLite, SQL Server |
+| NoSQL databases & caching | MongoDB, Redis, DynamoDB, Firestore, Elasticsearch, OpenSearch |
+| Data modeling & access | Prisma, TypeORM, SQLAlchemy, Drizzle ORM, database indexing, query optimization |
+| Distributed systems & messaging | Kafka, RabbitMQ, SQS, background jobs, microservices, event-driven architecture, system design |
+| Identity & access control | OAuth 2.0, OpenID Connect, JWT, RBAC, RLS |
+| API security & reliability | OWASP, schema validation, encryption, rate limiting |
+| Backend testing | Pytest, PHPUnit, Supertest, integration testing |
+| External integrations & automation | n8n, Zapier, Make, Google Apps Script, Google Sheets API, payment APIs, scheduled jobs |
 
-### 6. Mobile Architecture, AI & Production Engineering
+### 5. Cloud, DevOps & Infrastructure Engineering
 
-![Apple, Android Studio, Firebase, GitHub Actions, Git](https://skillicons.dev/icons?i=apple,androidstudio,firebase,githubactions,git&perline=12)
+![AWS, Azure, Google Cloud, Cloudflare, Docker, Kubernetes, Terraform, Linux, Nginx, Git, GitHub Actions](https://skillicons.dev/icons?i=aws,azure,gcp,cloudflare,docker,kubernetes,terraform,linux,nginx,git,githubactions&perline=12)
 
 | Category | Technologies & skills |
 | --- | --- |
+| Cloud platforms | AWS (EC2, S3, Lambda, RDS, ECS), Azure, Google Cloud, Cloudflare |
+| Managed application services | Vercel, Firebase, Supabase |
+| Containers & orchestration | Docker, Docker Compose, Kubernetes, Helm |
+| Infrastructure as code | Terraform |
+| Server administration & networking | Linux, Nginx |
+| Version control & CI/CD | Git, GitHub Actions, GitLab CI, Jenkins |
+| Observability & diagnostics | OpenTelemetry, Prometheus, Grafana, Sentry |
+| Infrastructure security & performance | Secrets management, k6, resource and cost optimization |
+
+### 6. Mobile App Development
+
+![Flutter, Dart, Swift, Kotlin, Android Studio, Apple](https://skillicons.dev/icons?i=flutter,dart,swift,kotlin,androidstudio,apple&perline=12)
+
+| Category | Technologies & skills |
+| --- | --- |
+| Cross-platform development | React Native, Expo, Flutter, Ionic, Capacitor, .NET MAUI, Kotlin Multiplatform |
+| Native iOS | SwiftUI, UIKit, Xcode, Swift Package Manager, CocoaPods |
+| Native Android | Jetpack Compose, Android SDK, Android Studio, Gradle, Android Jetpack |
 | Application architecture | Clean Architecture, MVVM, MVI, MVC, VIPER, dependency injection, modularization, SOLID principles |
-| Mobile AI & edge computing | Core ML, LiteRT, ONNX Runtime Mobile, ML Kit, on-device inference, vision and speech integration |
-| Mobile services | APNs, Firebase Cloud Messaging, deep links, universal links, Android App Links, background synchronization |
-| Payments & analytics | StoreKit, Google Play Billing, RevenueCat, Stripe, Firebase Analytics, Crashlytics, Sentry |
-| Security & privacy | Keychain, Android Keystore, secure storage, secure authentication, encrypted networking, permission management |
-| Performance | App startup, frame rate, memory profiling, battery usage, bundle size, network optimization, offline-first design |
-| Testing & debugging | XCTest, XCUITest, JUnit, Espresso, Flutter tests, Detox, Maestro, Appium, device simulators |
-| Release engineering | Fastlane, EAS Build, EAS Submit, TestFlight, App Store Connect, Google Play Console, code signing, CI/CD, staged rollouts |
+| UI & navigation | React Navigation, Expo Router, GoRouter, native navigation, adaptive layouts, gestures, animation, mobile accessibility |
+| Mobile state management | Riverpod, BLoC, Provider, Swift Combine, Kotlin Flow |
+| Mobile networking | Axios, Retrofit, URLSession, Dio |
+| Local persistence & synchronization | Room, Core Data, SwiftData, Realm, AsyncStorage, MMKV, offline-first applications |
+| Device capabilities | Camera, GPS, maps, Bluetooth, NFC, sensors, biometrics, background tasks, media and file handling |
+| On-device AI | Core ML, LiteRT, ONNX Runtime Mobile, ML Kit, on-device inference, mobile vision and speech integration |
+| Mobile platform services | APNs, Firebase Cloud Messaging, deep links, universal links, Android App Links |
+| App payments & analytics | StoreKit, Google Play Billing, RevenueCat, Stripe, Firebase Analytics, Crashlytics |
+| App security & privacy | Keychain, Android Keystore, secure storage, secure authentication, encrypted networking, permission management |
+| Mobile performance | App startup, frame rate, memory profiling, battery usage, bundle size, network optimization |
+| Device testing & debugging | XCTest, XCUITest, JUnit, Espresso, Flutter tests, Detox, Maestro, Appium, device simulators |
+| App build & release | Fastlane, EAS Build, EAS Submit, TestFlight, App Store Connect, Google Play Console, code signing, staged rollouts |
 
 ## Let's Connect
 
