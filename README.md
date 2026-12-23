@@ -125,18 +125,6 @@ My engineering focus spans the following six areas. Each includes the core techn
 | Testing & debugging | XCTest, XCUITest, JUnit, Espresso, Flutter tests, Detox, Maestro, Appium, device simulators |
 | Release engineering | Fastlane, EAS Build, EAS Submit, TestFlight, App Store Connect, Google Play Console, code signing, CI/CD, staged rollouts |
 
-## Selected Projects
-
-| Project | Domain | Product focus |
-| --- | --- | --- |
-| **AI Assistant** | AI · MCP | Cashback assistant connected to live product data through MCP |
-| **Sports Marketplace** | Sportstech · Full-stack | Peer-to-peer sports marketplace |
-| **Healthcare Platform** | AI · Healthtech · SaaS | AI-native EMR and CRM platform with healthcare interoperability |
-| **Storybook Generator** | Generative AI · SaaS | Personalized illustrated storybooks using LLMs and image generation |
-| **Multiplayer Strategy Game** | Full-stack · Gaming | Persistent multiplayer gameplay with interactive world maps |
-| **DeFi Platform** | Fintech · Web3 | Automated DeFi yield optimization on Solana |
-| **Workforce Management Platform** | SaaS · Cross-platform | Workforce management and productivity analytics |
-
 ## Let's Connect
 
 I'm available for remote freelance and contract opportunities in AI engineering, full-stack software development and mobile applications.
